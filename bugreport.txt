@@ -1,0 +1,898 @@
+date/time          : 2025-09-05, 06:06:38, 346ms
+computer name      : DESKTOP-ABQM4KT
+user name          : boowh
+registered owner   : boowhoo6969@gmail.com
+operating system   : Windows 10 x64 build 19045
+system language    : English
+system up time     : 18 days 11 hours
+program up time    : 49 seconds
+processors         : 12x AMD Ryzen 5 3600 6-Core Processor
+physical memory    : 1206/8122 MB (free/total)
+free disk space    : (C:) 21.01 GB
+display mode       : 1920x1080, 32 bit
+process id         : $5158
+allocated memory   : 172.62 MB
+largest free block : 1.99 GB
+executable         : Themida64.exe
+exec. date/time    : 2024-01-14 12:00
+version            : 3.1.8.0
+compiled with      : Delphi 10.1 Berlin
+madExcept version  : 4.0.21
+Themida64.exe.mad  : $000e5744, $466f582f, $82a59ca2
+callstack crc      : $99239670, $876ef05d, $876ef05d
+exception number   : 1
+exception class    : EFOpenError
+exception message  : Cannot open file "C:\Users\boowh\OneDrive\Desktop\Nuke.pl_3.0_src\x64\Release\Nuke.pl_protected.dll". Operation did not complete successfully because the file contains a virus or potentially unwanted software.
+
+main thread ($6f60):
+00530733 +12b Themida64.exe segment%45  public%7061
+005305e4 +020 Themida64.exe segment%45  public%7060
+00e9d35f +02b Themida64.exe segment%396 public%72301
+01389b22 +2aa Themida64.exe segment%552 public%103836
+01383ecb +067 Themida64.exe segment%552 public%103801
+0060fabb +00f Themida64.exe segment%85  public%13158
+0060f99f +02b Themida64.exe segment%85  public%13153
+00541918 +014 Themida64.exe segment%45  public%7552
+755e5f1b +00b user32.dll                DispatchMessageW
+0068807f +0f3 Themida64.exe segment%92  public%15970
+006880c2 +00a Themida64.exe segment%92  public%15972
+006883f5 +0c9 Themida64.exe segment%92  public%15977
+013c8f5d +1d9 Themida64.exe segment%901 public%104531
+75a9fcc7 +017 KERNEL32.DLL              BaseThreadInitThunk
+
+thread $1234:
+75a9fcc7 +17 KERNEL32.DLL  BaseThreadInitThunk
+
+thread $503c:
+75a9fcc7 +17 KERNEL32.DLL  BaseThreadInitThunk
+
+thread $89f4:
+75a9fcc7 +17 KERNEL32.DLL  BaseThreadInitThunk
+
+thread $6ee0: <priority:2>
+755d3eaf +4f user32.dll               GetMessageA
+004afcf9 +0d Themida64.exe segment%34 public%4125
+004afd5e +32 Themida64.exe segment%34 public%4126
+75a9fcc7 +17 KERNEL32.DLL             BaseThreadInitThunk
+>> created by main thread ($6f60) at:
+6a9b34b5 +00 winmm.dll
+
+thread $3704:
+7656bbfd +fd KERNELBASE.dll            WaitForMultipleObjectsEx
+004afcf9 +0d Themida64.exe  segment%34 public%4125
+004afd5e +32 Themida64.exe  segment%34 public%4126
+75a9fcc7 +17 KERNEL32.DLL              BaseThreadInitThunk
+>> created by main thread ($6f60) at:
+7724e634 +00 combase.dll
+
+thread $3dc8:
+75a9fcc7 +17 KERNEL32.DLL  BaseThreadInitThunk
+
+thread $7630:
+75a9fcc7 +17 KERNEL32.DLL  BaseThreadInitThunk
+
+thread $7820:
+7656bbfd +fd KERNELBASE.dll            WaitForMultipleObjectsEx
+004afcf9 +0d Themida64.exe  segment%34 public%4125
+004afd5e +32 Themida64.exe  segment%34 public%4126
+75a9fcc7 +17 KERNEL32.DLL              BaseThreadInitThunk
+>> created by main thread ($6f60) at:
+7724e634 +00 combase.dll
+
+thread $8cb4:
+75a9fcc7 +17 KERNEL32.DLL  BaseThreadInitThunk
+
+thread $84cc:
+75a9fcc7 +17 KERNEL32.DLL  BaseThreadInitThunk
+
+thread $25d4:
+75a9fcc7 +17 KERNEL32.DLL  BaseThreadInitThunk
+
+thread $8e58:
+75a9fcc7 +17 KERNEL32.DLL  BaseThreadInitThunk
+
+thread $7cbc:
+75a9fcc7 +17 KERNEL32.DLL  BaseThreadInitThunk
+
+thread $2644:
+75a9fcc7 +17 KERNEL32.DLL  BaseThreadInitThunk
+
+thread $78d4:
+75a9fcc7 +17 KERNEL32.DLL  BaseThreadInitThunk
+
+thread $92dc:
+76552813 +93 KERNELBASE.dll            WaitForSingleObjectEx
+004afcf9 +0d Themida64.exe  segment%34 public%4125
+004afd5e +32 Themida64.exe  segment%34 public%4126
+75a9fcc7 +17 KERNEL32.DLL              BaseThreadInitThunk
+>> created by main thread ($6f60) at:
+61e7d700 +00 VCOMP140.DLL
+
+thread $5078:
+76552813 +93 KERNELBASE.dll            WaitForSingleObjectEx
+004afcf9 +0d Themida64.exe  segment%34 public%4125
+004afd5e +32 Themida64.exe  segment%34 public%4126
+75a9fcc7 +17 KERNEL32.DLL              BaseThreadInitThunk
+>> created by main thread ($6f60) at:
+61e7d700 +00 VCOMP140.DLL
+
+thread $720c:
+76552813 +93 KERNELBASE.dll            WaitForSingleObjectEx
+004afcf9 +0d Themida64.exe  segment%34 public%4125
+004afd5e +32 Themida64.exe  segment%34 public%4126
+75a9fcc7 +17 KERNEL32.DLL              BaseThreadInitThunk
+>> created by main thread ($6f60) at:
+61e7d700 +00 VCOMP140.DLL
+
+thread $6d68:
+76552813 +93 KERNELBASE.dll            WaitForSingleObjectEx
+004afcf9 +0d Themida64.exe  segment%34 public%4125
+004afd5e +32 Themida64.exe  segment%34 public%4126
+75a9fcc7 +17 KERNEL32.DLL              BaseThreadInitThunk
+>> created by main thread ($6f60) at:
+61e7d700 +00 VCOMP140.DLL
+
+thread $3fd8:
+76552813 +93 KERNELBASE.dll            WaitForSingleObjectEx
+004afcf9 +0d Themida64.exe  segment%34 public%4125
+004afd5e +32 Themida64.exe  segment%34 public%4126
+75a9fcc7 +17 KERNEL32.DLL              BaseThreadInitThunk
+>> created by main thread ($6f60) at:
+61e7d700 +00 VCOMP140.DLL
+
+thread $6c44:
+76552813 +93 KERNELBASE.dll            WaitForSingleObjectEx
+004afcf9 +0d Themida64.exe  segment%34 public%4125
+004afd5e +32 Themida64.exe  segment%34 public%4126
+75a9fcc7 +17 KERNEL32.DLL              BaseThreadInitThunk
+>> created by main thread ($6f60) at:
+61e7d700 +00 VCOMP140.DLL
+
+thread $25d0:
+76552813 +93 KERNELBASE.dll            WaitForSingleObjectEx
+004afcf9 +0d Themida64.exe  segment%34 public%4125
+004afd5e +32 Themida64.exe  segment%34 public%4126
+75a9fcc7 +17 KERNEL32.DLL              BaseThreadInitThunk
+>> created by main thread ($6f60) at:
+61e7d700 +00 VCOMP140.DLL
+
+thread $907c:
+76552813 +93 KERNELBASE.dll            WaitForSingleObjectEx
+004afcf9 +0d Themida64.exe  segment%34 public%4125
+004afd5e +32 Themida64.exe  segment%34 public%4126
+75a9fcc7 +17 KERNEL32.DLL              BaseThreadInitThunk
+>> created by main thread ($6f60) at:
+61e7d700 +00 VCOMP140.DLL
+
+thread $58dc:
+76552813 +93 KERNELBASE.dll            WaitForSingleObjectEx
+004afcf9 +0d Themida64.exe  segment%34 public%4125
+004afd5e +32 Themida64.exe  segment%34 public%4126
+75a9fcc7 +17 KERNEL32.DLL              BaseThreadInitThunk
+>> created by main thread ($6f60) at:
+61e7d700 +00 VCOMP140.DLL
+
+thread $4b80:
+76552813 +93 KERNELBASE.dll            WaitForSingleObjectEx
+004afcf9 +0d Themida64.exe  segment%34 public%4125
+004afd5e +32 Themida64.exe  segment%34 public%4126
+75a9fcc7 +17 KERNEL32.DLL              BaseThreadInitThunk
+>> created by main thread ($6f60) at:
+61e7d700 +00 VCOMP140.DLL
+
+thread $5c44:
+76552813 +93 KERNELBASE.dll            WaitForSingleObjectEx
+004afcf9 +0d Themida64.exe  segment%34 public%4125
+004afd5e +32 Themida64.exe  segment%34 public%4126
+75a9fcc7 +17 KERNEL32.DLL              BaseThreadInitThunk
+>> created by main thread ($6f60) at:
+61e7d700 +00 VCOMP140.DLL
+
+thread $5550 (TProtectionThread):
+76575605 +45 KERNELBASE.dll             SleepEx
+765755aa +0a KERNELBASE.dll             Sleep
+10096915 +25 MainDll.dll                Fn8197
+004afe13 +2b Themida64.exe  segment%34  public%4127
+0053db5d +49 Themida64.exe  segment%45  public%7344
+0040af00 +28 Themida64.exe  segment%0   public%352
+004afcf9 +0d Themida64.exe  segment%34  public%4125
+004afd5e +32 Themida64.exe  segment%34  public%4126
+75a9fcc7 +17 KERNEL32.DLL               BaseThreadInitThunk
+>> created by main thread ($6f60) at:
+00e9def2 +52 Themida64.exe  segment%397 public%72348
+
+thread $5bf4:
+76575605 +45 KERNELBASE.dll            SleepEx
+765755aa +0a KERNELBASE.dll            Sleep
+004afcf9 +0d Themida64.exe  segment%34 public%4125
+004afd5e +32 Themida64.exe  segment%34 public%4126
+75a9fcc7 +17 KERNEL32.DLL              BaseThreadInitThunk
+>> created by thread $5550 (TProtectionThread) at:
+1009ebb3 +00 MainDll.dll
+
+thread $7ff4:
+76552813 +93 KERNELBASE.dll            WaitForSingleObjectEx
+004afcf9 +0d Themida64.exe  segment%34 public%4125
+004afd5e +32 Themida64.exe  segment%34 public%4126
+75a9fcc7 +17 KERNEL32.DLL              BaseThreadInitThunk
+>> created by thread $5550 (TProtectionThread) at:
+61e7d700 +00 VCOMP140.DLL
+
+thread $73e8:
+76552813 +93 KERNELBASE.dll            WaitForSingleObjectEx
+004afcf9 +0d Themida64.exe  segment%34 public%4125
+004afd5e +32 Themida64.exe  segment%34 public%4126
+75a9fcc7 +17 KERNEL32.DLL              BaseThreadInitThunk
+>> created by thread $5550 (TProtectionThread) at:
+61e7d700 +00 VCOMP140.DLL
+
+thread $68c8:
+76552813 +93 KERNELBASE.dll            WaitForSingleObjectEx
+004afcf9 +0d Themida64.exe  segment%34 public%4125
+004afd5e +32 Themida64.exe  segment%34 public%4126
+75a9fcc7 +17 KERNEL32.DLL              BaseThreadInitThunk
+>> created by thread $5550 (TProtectionThread) at:
+61e7d700 +00 VCOMP140.DLL
+
+thread $83b0:
+76552813 +93 KERNELBASE.dll            WaitForSingleObjectEx
+004afcf9 +0d Themida64.exe  segment%34 public%4125
+004afd5e +32 Themida64.exe  segment%34 public%4126
+75a9fcc7 +17 KERNEL32.DLL              BaseThreadInitThunk
+>> created by thread $5550 (TProtectionThread) at:
+61e7d700 +00 VCOMP140.DLL
+
+thread $8a04:
+76552813 +93 KERNELBASE.dll            WaitForSingleObjectEx
+004afcf9 +0d Themida64.exe  segment%34 public%4125
+004afd5e +32 Themida64.exe  segment%34 public%4126
+75a9fcc7 +17 KERNEL32.DLL              BaseThreadInitThunk
+>> created by thread $5550 (TProtectionThread) at:
+61e7d700 +00 VCOMP140.DLL
+
+thread $3ed0:
+76552813 +93 KERNELBASE.dll            WaitForSingleObjectEx
+004afcf9 +0d Themida64.exe  segment%34 public%4125
+004afd5e +32 Themida64.exe  segment%34 public%4126
+75a9fcc7 +17 KERNEL32.DLL              BaseThreadInitThunk
+>> created by thread $5550 (TProtectionThread) at:
+61e7d700 +00 VCOMP140.DLL
+
+thread $58e8:
+76552813 +93 KERNELBASE.dll            WaitForSingleObjectEx
+004afcf9 +0d Themida64.exe  segment%34 public%4125
+004afd5e +32 Themida64.exe  segment%34 public%4126
+75a9fcc7 +17 KERNEL32.DLL              BaseThreadInitThunk
+>> created by thread $5550 (TProtectionThread) at:
+61e7d700 +00 VCOMP140.DLL
+
+thread $64bc:
+76552813 +93 KERNELBASE.dll            WaitForSingleObjectEx
+004afcf9 +0d Themida64.exe  segment%34 public%4125
+004afd5e +32 Themida64.exe  segment%34 public%4126
+75a9fcc7 +17 KERNEL32.DLL              BaseThreadInitThunk
+>> created by thread $5550 (TProtectionThread) at:
+61e7d700 +00 VCOMP140.DLL
+
+thread $2dc4:
+76552813 +93 KERNELBASE.dll            WaitForSingleObjectEx
+004afcf9 +0d Themida64.exe  segment%34 public%4125
+004afd5e +32 Themida64.exe  segment%34 public%4126
+75a9fcc7 +17 KERNEL32.DLL              BaseThreadInitThunk
+>> created by thread $5550 (TProtectionThread) at:
+61e7d700 +00 VCOMP140.DLL
+
+thread $1690:
+76552813 +93 KERNELBASE.dll            WaitForSingleObjectEx
+004afcf9 +0d Themida64.exe  segment%34 public%4125
+004afd5e +32 Themida64.exe  segment%34 public%4126
+75a9fcc7 +17 KERNEL32.DLL              BaseThreadInitThunk
+>> created by thread $5550 (TProtectionThread) at:
+61e7d700 +00 VCOMP140.DLL
+
+thread $1670:
+76552813 +93 KERNELBASE.dll            WaitForSingleObjectEx
+004afcf9 +0d Themida64.exe  segment%34 public%4125
+004afd5e +32 Themida64.exe  segment%34 public%4126
+75a9fcc7 +17 KERNEL32.DLL              BaseThreadInitThunk
+>> created by thread $5550 (TProtectionThread) at:
+61e7d700 +00 VCOMP140.DLL
+
+modules:
+00400000 Themida64.exe                   3.1.8.0             C:\Users\boowh\OneDrive\Desktop\thermida
+10000000 MainDll.dll                                         C:\Users\boowh\OneDrive\Desktop\thermida
+5d720000 NetworkExplorer.dll             10.0.19041.4355     C:\Windows\system32
+5d740000 FileSyncShell.dll               25.149.803.3        C:\Users\boowh\AppData\Local\Microsoft\OneDrive\25.149.0803.0003\i386
+5d900000 ActXPrxy.dll                    10.0.19041.6157     C:\Windows\System32
+5dbe0000 PortableDeviceApi.dll           10.0.19041.5553     C:\Windows\System32
+5dc70000 mssprxy.dll                     7.0.19041.6093      C:\Windows\system32
+5dc90000 wpdshext.dll                    10.0.19041.5553     C:\Windows\system32
+5dd20000 cldapi.dll                      10.0.19041.5678     C:\Windows\SYSTEM32
+5dd40000 DevDispItemProvider.dll         10.0.19041.3636     C:\Windows\System32
+5dd60000 PlayToDevice.dll                10.0.19041.3636     C:\Windows\System32
+5ddb0000 dlnashext.dll                   10.0.19041.4355     C:\Windows\System32
+5de00000 DAVHLPR.dll                     10.0.19041.3636     C:\Windows\System32
+5de10000 davclnt.dll                     10.0.19041.3636     C:\Windows\System32
+5de30000 ntlanman.dll                    10.0.19041.4842     C:\Windows\System32
+5de50000 drprov.dll                      10.0.19041.3636     C:\Windows\System32
+5de60000 Windows.Storage.Search.dll      10.0.19041.5794     C:\Windows\system32
+5df00000 Windows.StateRepositoryPS.dll   10.0.19041.6093     C:\Windows\System32
+5e0d0000 MPR.dll                         10.0.19041.3636     C:\Windows\SYSTEM32
+5e0f0000 IconCodecService.dll            10.0.19041.1        C:\Windows\system32
+5e100000 StructuredQuery.dll             7.0.19041.4355      C:\Windows\System32
+5e1c0000 Windows.FileExplorer.Common.dll 10.0.19041.5848     C:\Windows\System32
+5e210000 tiptsf.dll                      10.0.19041.5794     C:\Program Files (x86)\Common Files\microsoft shared\ink
+5e2a0000 DUI70.dll                       10.0.19041.4355     C:\Windows\SYSTEM32
+5e400000 Windows.Globalization.dll       10.0.19041.4355     C:\Windows\System32
+5e550000 Msftedit.dll                    10.0.19041.5915     C:\Windows\SYSTEM32
+60f10000 thumbcache.dll                  10.0.19041.5794     C:\Windows\System32
+60f60000 edputil.dll                     10.0.19041.4355     C:\Windows\SYSTEM32
+60f80000 DUser.dll                       10.0.19041.3636     C:\Windows\SYSTEM32
+61000000 bcp47mrm.dll                    10.0.19041.4355     C:\Windows\System32
+61030000 msls31.dll                      3.10.349.0          C:\Windows\SYSTEM32
+61070000 RICHED20.DLL                    5.31.23.1231        C:\Windows\SYSTEM32
+610f0000 dbgcore.DLL                     10.0.19041.5794     C:\Windows\SYSTEM32
+61120000 libspv.dll                                          C:\Users\boowh\OneDrive\Desktop\thermida
+618a0000 USP10.dll                       10.0.19041.3636     C:\Windows\SYSTEM32
+618c0000 winspool.drv                    10.0.19041.5794     C:\Windows\SYSTEM32
+61940000 oleacc.dll                      7.2.19041.3636      C:\Windows\SYSTEM32
+619a0000 uiautomationcore.dll            7.2.19041.5794      C:\Windows\System32
+61c20000 dbghelp.dll                     10.0.19041.5848     C:\Windows\SYSTEM32
+61dd0000 globinputhost.dll               10.0.19041.5794     C:\Windows\SYSTEM32
+61df0000 FaultRep.dll                    10.0.19041.5794     C:\Windows\SYSTEM32
+61e60000 41ec407e.dll                                        C:\Users\boowh\AppData\Local\Temp
+61e70000 VCOMP140.DLL                    14.0.24212.0        C:\Users\boowh\OneDrive\Desktop\thermida
+61fa0000 policymanager.dll               10.0.19041.5794     C:\Windows\SYSTEM32
+62030000 cscapi.dll                      10.0.19041.3636     C:\Windows\SYSTEM32
+62040000 ntshrui.dll                     10.0.19041.5794     C:\Windows\system32
+620a0000 WinlicenseSDK.dll               2.2.5.0             C:\Users\boowh\OneDrive\Desktop\thermida
+620e0000 OneCoreUAPCommonProxyStub.dll   10.0.19041.5915     C:\Windows\System32
+624a0000 d2d1.dll                        10.0.19041.5794     C:\Windows\system32
+629c0000 explorerframe.dll               10.0.19041.6033     C:\Windows\system32
+62be0000 gdiplus.dll                     10.0.19041.6216     C:\Windows\WinSxS\x86_microsoft.windows.gdiplus_6595b64144ccf1df_1.1.19041.6216_none_d94ccfa7e1087f2c
+633d0000 Bcp47Langs.dll                  10.0.19041.5794     C:\Windows\System32
+63420000 sxs.dll                         10.0.19041.5438     C:\Windows\SYSTEM32
+63540000 twinapi.dll                     10.0.19041.5848     C:\Windows\System32
+63720000 LINKINFO.dll                    10.0.19041.3636     C:\Windows\SYSTEM32
+63760000 TextShaping.dll                                     C:\Windows\SYSTEM32
+63890000 WindowsCodecs.dll               10.0.19041.6093     C:\Windows\SYSTEM32
+658d0000 MMDevApi.dll                    10.0.19041.5915     C:\Windows\System32
+65940000 textinputframework.dll          10.0.19041.5794     C:\Windows\SYSTEM32
+66e10000 twinapi.appcore.dll             10.0.19041.5848     C:\Windows\system32
+66fb0000 d3d11.dll                       10.0.19041.5794     C:\Windows\system32
+67190000 dcomp.dll                       10.0.19041.6157     C:\Windows\system32
+67300000 dxgi.dll                        10.0.19041.5794     C:\Windows\system32
+673f0000 dataexchange.dll                10.0.19041.5794     C:\Windows\system32
+67530000 dwmapi.dll                      10.0.19041.6157     C:\Windows\SYSTEM32
+67800000 msimg32.dll                     10.0.19041.3636     C:\Windows\SYSTEM32
+67bc0000 CoreMessaging.dll               10.0.19041.5915     C:\Windows\SYSTEM32
+67c60000 CoreUIComponents.dll            10.0.19041.3636     C:\Windows\SYSTEM32
+67ee0000 wintypes.dll                    10.0.19041.5794     C:\Windows\SYSTEM32
+6a9b0000 winmm.dll                       10.0.19041.3636     C:\Windows\SYSTEM32
+6b850000 DEVOBJ.dll                      10.0.19041.5794     C:\Windows\System32
+6b880000 wsock32.dll                     10.0.19041.1        C:\Windows\SYSTEM32
+6b890000 comctl32.dll                    6.10.19041.5915     C:\Windows\WinSxS\x86_microsoft.windows.common-controls_6595b64144ccf1df_6.0.19041.5915_none_a861f0a88675f0cd
+6e6d0000 uxtheme.dll                     10.0.19041.5965     C:\Windows\system32
+6e750000 atlthunk.dll                    10.0.19041.5438     C:\Windows\SYSTEM32
+6e760000 apphelp.dll                     10.0.19041.6157     C:\Windows\SYSTEM32
+6e810000 oledlg.dll                      10.0.19041.5794     C:\Windows\SYSTEM32
+6e840000 SHFolder.dll                    10.0.19041.1        C:\Windows\SYSTEM32
+6e890000 msvcp110_win.dll                10.0.19041.3636     C:\Windows\SYSTEM32
+6ea10000 wkscli.dll                      10.0.19041.3636     C:\Windows\SYSTEM32
+6ea30000 netapi32.dll                    10.0.19041.3636     C:\Windows\SYSTEM32
+6ed90000 Secur32.dll                     10.0.19041.3636     C:\Windows\SYSTEM32
+701f0000 dhcpcsvc.DLL                    10.0.19041.3636     C:\Windows\SYSTEM32
+70330000 WININET.dll                     11.0.19041.5794     C:\Windows\SYSTEM32
+70820000 USERENV.dll                     10.0.19041.5794     C:\Windows\SYSTEM32
+70c60000 MSASN1.dll                      10.0.19041.3636     C:\Windows\SYSTEM32
+70c70000 FLTLIB.DLL                      10.0.19041.3636     C:\Windows\SYSTEM32
+70c90000 propsys.dll                     7.0.19041.5794      C:\Windows\system32
+70d50000 iertutil.dll                    11.0.19041.6157     C:\Windows\System32
+70ff0000 SspiCli.dll                     10.0.19041.4239     C:\Windows\SYSTEM32
+71020000 srvcli.dll                      10.0.19041.3636     C:\Windows\System32
+71040000 NETUTILS.DLL                    10.0.19041.3636     C:\Windows\SYSTEM32
+71050000 urlmon.dll                      11.0.19041.6157     C:\Windows\System32
+71280000 WINSTA.dll                      10.0.19041.3636     C:\Windows\SYSTEM32
+712d0000 wtsapi32.dll                    10.0.19041.3636     C:\Windows\SYSTEM32
+712e0000 ntmarta.dll                     10.0.19041.3636     C:\Windows\SYSTEM32
+713b0000 Iphlpapi.dll                    10.0.19041.3636     C:\Windows\SYSTEM32
+714d0000 profapi.dll                     10.0.19041.6033     C:\Windows\SYSTEM32
+714f0000 Wldp.dll                        10.0.19041.5794     C:\Windows\SYSTEM32
+71520000 windows.storage.dll             10.0.19041.6216     C:\Windows\SYSTEM32
+72be0000 CRYPTBASE.DLL                   10.0.19041.3636     C:\Windows\SYSTEM32
+75420000 version.dll                     10.0.19041.3636     C:\Windows\SYSTEM32
+75430000 kernel.appcore.dll              10.0.19041.3758     C:\Windows\SYSTEM32
+75530000 msvcp_win.dll                   10.0.19041.3636     C:\Windows\System32
+755b0000 user32.dll                      10.0.19041.6216     C:\Windows\System32
+75750000 oleaut32.dll                    10.0.19041.3636     C:\Windows\System32
+75960000 CRYPT32.dll                     10.0.19041.6157     C:\Windows\System32
+75a60000 IMAGEHLP.DLL                    10.0.19041.3636     C:\Windows\System32
+75a80000 KERNEL32.DLL                    10.0.19041.5915     C:\Windows\System32
+75b70000 coml2.dll                       10.0.19041.4355     C:\Windows\System32
+75bd0000 ole32.dll                       10.0.19041.5915     C:\Windows\System32
+75d20000 SETUPAPI.DLL                    10.0.19041.5794     C:\Windows\System32
+76160000 RPCRT4.dll                      10.0.19041.6157     C:\Windows\System32
+76280000 sechost.dll                     10.0.19041.5915     C:\Windows\System32
+76300000 advapi32.dll                    10.0.19041.6093     C:\Windows\System32
+76410000 IMM32.dll                       10.0.19041.6157     C:\Windows\System32
+76440000 KERNELBASE.dll                  10.0.19041.6216     C:\Windows\System32
+76680000 clbcatq.dll                     2001.12.10941.16384 C:\Windows\System32
+76700000 win32u.dll                      10.0.19041.6216     C:\Windows\System32
+76720000 comdlg32.dll                    10.0.19041.5848     C:\Windows\System32
+767d0000 msvcrt.dll                      7.0.19041.3636      C:\Windows\System32
+76890000 shell32.dll                     10.0.19041.6216     C:\Windows\System32
+76e70000 MSCTF.dll                       10.0.19041.5794     C:\Windows\System32
+76f50000 shcore.dll                      10.0.19041.5794     C:\Windows\System32
+76fe0000 bcryptPrimitives.dll            10.0.19041.5438     C:\Windows\System32
+77050000 GDI32.dll                       10.0.19041.6157     C:\Windows\System32
+77080000 WS2_32.dll                      10.0.19041.3636     C:\Windows\System32
+770f0000 bcrypt.dll                      10.0.19041.5438     C:\Windows\System32
+77120000 cfgmgr32.dll                    10.0.19041.3996     C:\Windows\System32
+77160000 combase.dll                     10.0.19041.6093     C:\Windows\System32
+773e0000 ucrtbase.dll                    10.0.19041.3636     C:\Windows\System32
+77500000 gdi32full.dll                   10.0.19041.6216     C:\Windows\System32
+775f0000 NSI.dll                         10.0.19041.5438     C:\Windows\System32
+77600000 SHLWAPI.dll                     10.0.19041.5915     C:\Windows\System32
+77650000 WINTRUST.dll                    10.0.19041.6157     C:\Windows\System32
+776c0000 ntdll.dll                       10.0.19041.6216     C:\Windows\SYSTEM32
+
+processes:
+0000 Idle                           0 0   0
+0004 System                         0 0   0
+0094 Registry                       0 0   0
+01d4 smss.exe                       0 0   0
+0278 csrss.exe                      0 0   0
+0328 wininit.exe                    0 0   0
+03b8 services.exe                   0 0   0
+03c0 lsass.exe                      0 0   0
+0320 svchost.exe                    0 0   0
+03e0 fontdrvhost.exe                0 0   0
+0450 svchost.exe                    0 0   0
+0484 svchost.exe                    0 0   0
+0504 svchost.exe                    0 0   0
+0544 svchost.exe                    0 0   0
+054c svchost.exe                    0 0   0
+0540 svchost.exe                    0 0   0
+0558 svchost.exe                    0 0   0
+05e0 svchost.exe                    0 0   0
+0618 svchost.exe                    0 0   0
+06f8 svchost.exe                    0 0   0
+0738 svchost.exe                    0 0   0
+0760 amdfendrsr.exe                 0 0   0
+0770 atiesrxx.exe                   0 0   0
+07a4 svchost.exe                    0 0   0
+07dc svchost.exe                    0 0   0
+065c svchost.exe                    0 0   0
+0828 svchost.exe                    0 0   0
+0844 svchost.exe                    0 0   0
+084c svchost.exe                    0 0   0
+0854 svchost.exe                    0 0   0
+0884 svchost.exe                    0 0   0
+091c svchost.exe                    0 0   0
+0934 Memory Compression             0 0   0
+0964 dasHost.exe                    0 0   0
+096c svchost.exe                    0 0   0
+0974 svchost.exe                    0 0   0
+09e0 svchost.exe                    0 0   0
+0a80 svchost.exe                    0 0   0
+0ad4 svchost.exe                    0 0   0
+0b30 svchost.exe                    0 0   0
+0b34 svchost.exe                    0 0   0
+0b40 svchost.exe                    0 0   0
+0b94 svchost.exe                    0 0   0
+0bb0 svchost.exe                    0 0   0
+0c80 svchost.exe                    0 0   0
+0cb4 svchost.exe                    0 0   0
+0d04 spoolsv.exe                    0 0   0
+0d58 svchost.exe                    0 0   0
+0d7c svchost.exe                    0 0   0
+0e38 svchost.exe                    0 0   0
+0e40 svchost.exe                    0 0   0
+0e48 svchost.exe                    0 0   0
+0e50 svchost.exe                    0 0   0
+0e58 svchost.exe                    0 0   0
+0e6c svchost.exe                    0 0   0
+0e78 svchost.exe                    0 0   0
+0e8c svchost.exe                    0 0   0
+0ed8 MpDefenderCoreService.exe      0 0   0
+0ee4 CortexLauncherService.exe      0 0   0
+0eec RazerCentralService.exe        0 0   0
+0efc GameManagerService3.exe        0 0   0
+0f18 MsMpEng.exe                    0 0   0
+0f64 hola_svc.exe                   0 0   0
+0d90 svchost.exe                    0 0   0
+1078 svchost.exe                    0 0   0
+10a0 svchost.exe                    0 0   0
+10b4 wlanext.exe                    0 0   0
+10c8 conhost.exe                    0 0   0
+14e8 dllhost.exe                    0 0   0
+155c net_updater64.exe              0 0   0
+16a0 svchost.exe                    0 0   0
+18c0 svchost.exe                    0 0   0
+19c4 svchost.exe                    0 0   0
+19cc svchost.exe                    0 0   0
+1a74 AggregatorHost.exe             0 0   0
+1ae8 svchost.exe                    0 0   0
+1b9c WmiPrvSE.exe                   0 0   0
+130c svchost.exe                    0 0   0
+1e34 svchost.exe                    0 0   0
+09b0 svchost.exe                    0 0   0
+20b0 svchost.exe                    0 0   0
+21c4 svchost.exe                    0 0   0
+1394 AUEPMaster.exe                 0 0   0
+1f64 svchost.exe                    0 0   0
+2334 svchost.exe                    0 0   0
+1330 svchost.exe                    0 0   0
+27e8 svchost.exe                    0 0   0
+2e84 svchost.exe                    0 0   0
+10bc SecurityHealthService.exe      0 0   0
+4560 AUEPDU.exe                     0 0   0
+1fe4 svchost.exe                    0 0   0
+2720 svchost.exe                    0 0   0
+1644 svchost.exe                    0 0   0
+10e4 svchost.exe                    0 0   0
+4edc svchost.exe                    0 0   0
+2134 svchost.exe                    0 0   0
+5318 svchost.exe                    0 0   0
+53f8 svchost.exe                    0 0   0
+0fa4 svchost.exe                    0 0   0
+28ac lghub_updater.exe              0 0   0
+2a7c NisSrv.exe                     0 0   0
+76ac svchost.exe                    0 0   0
+7bac svchost.exe                    0 0   0
+2104 gamingservices.exe             0 0   0
+6734 gamingservicesnet.exe          0 0   0
+5c6c EABackgroundService.exe        0 0   0
+119c svchost.exe                    0 0   0
+35dc SearchIndexer.exe              0 0   0
+7838 MoUsoCoreWorker.exe            0 0   0
+462c svchost.exe                    0 0   0
+2f4c svchost.exe                    0 0   0
+0cd8 svchost.exe                    0 0   0
+1768 csrss.exe                      7 0   0
+70d4 winlogon.exe                   7 0   0
+3f88 fontdrvhost.exe                7 0   0
+89e4 dwm.exe                        7 0   0
+58e0 atieclxx.exe                   7 0   0
+492c sihost.exe                     7 0   16  normal       C:\Windows\System32
+41c8 svchost.exe                    7 0   1   normal       C:\Windows\System32
+0f50 svchost.exe                    7 4   11  normal       C:\Windows\System32
+8e90 svchost.exe                    0 0   0
+4d18 explorer.exe                   7 603 470 normal       C:\Windows
+2d80 taskhostw.exe                  7 8   6   normal       C:\Windows\System32
+0c78 svchost.exe                    7 36  13  normal       C:\Windows\System32
+2144 SearchApp.exe                  7 0   22  normal       C:\Windows\SystemApps\Microsoft.Windows.Search_cw5n1h2txyewy
+68e8 RuntimeBroker.exe              7 42  32  normal       C:\Windows\System32
+21f8 StartMenuExperienceHost.exe    7 7   38  normal       C:\Windows\SystemApps\Microsoft.Windows.StartMenuExperienceHost_cw5n1h2txyewy
+231c RuntimeBroker.exe              7 36  3   normal       C:\Windows\System32
+2e64 msedgewebview2.exe             7 22  43  normal       C:\Program Files (x86)\Microsoft\EdgeWebView\Application\139.0.3405.125
+756c msedgewebview2.exe             7 0   3   normal       C:\Program Files (x86)\Microsoft\EdgeWebView\Application\139.0.3405.125
+0fa0 SearchApp.exe                  7 23  68  normal       C:\Windows\SystemApps\Microsoft.Windows.Search_cw5n1h2txyewy
+5ba4 ctfmon.exe                     7 0   0
+8bec msedgewebview2.exe             7 5   27  above normal C:\Program Files (x86)\Microsoft\EdgeWebView\Application\139.0.3405.125
+4a68 svchost.exe                    7 0   2   normal       C:\Windows\System32
+1bcc msedgewebview2.exe             7 0   7   normal       C:\Program Files (x86)\Microsoft\EdgeWebView\Application\139.0.3405.125
+7f78 msedgewebview2.exe             7 0   0   normal       C:\Program Files (x86)\Microsoft\EdgeWebView\Application\139.0.3405.125
+2270 msedgewebview2.exe             7 0   0   idle         C:\Program Files (x86)\Microsoft\EdgeWebView\Application\139.0.3405.125
+1640 UserOOBEBroker.exe             7 0   1   normal       C:\Windows\System32\oobe
+0c7c LockApp.exe                    7 6   20  normal       C:\Windows\SystemApps\Microsoft.LockApp_cw5n1h2txyewy
+29e0 RuntimeBroker.exe              7 36  7   normal       C:\Windows\System32
+78b8 TextInputHost.exe              7 0   35  normal       C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy
+5268 RuntimeBroker.exe              7 0   7   normal       C:\Windows\System32
+1e44 SecurityHealthSystray.exe      7 7   6   normal       C:\Windows\System32
+1d6c PhoneExperienceHost.exe        7 0   16  normal       C:\Program Files\WindowsApps\Microsoft.YourPhone_1.25072.63.0_x64__8wekyb3d8bbwe
+15dc hola.exe                       7 7   6   normal       C:\Program Files\Hola\app
+45fc OneDrive.exe                   7 243 129 normal       C:\Users\boowh\AppData\Local\Microsoft\OneDrive
+90c4 RazerCortex.exe                7 0   0
+58b4 lghub_system_tray.exe          7 9   25  normal       C:\Program Files\LGHUB\system_tray
+1208 lghub_agent.exe                7 0   45  normal       C:\Program Files\LGHUB
+2b54 steam.exe                      7 135 48  normal       C:\Program Files (x86)\Steam
+21b0 Razer Central.exe              7 23  67  normal       C:\Program Files (x86)\Razer\Razer Services\Razer Central
+5020 steamwebhelper.exe             7 96  123 normal       C:\Program Files (x86)\Steam\bin\cef\cef.win7x64
+70f0 steamservice.exe               0 0   0
+15a4 EADesktop.exe                  7 47  66  normal       C:\Program Files\Electronic Arts\EA Desktop\EA Desktop
+68ac steamwebhelper.exe             7 0   4   normal       C:\Program Files (x86)\Steam\bin\cef\cef.win7x64
+5468 steamwebhelper.exe             7 29  49  above normal C:\Program Files (x86)\Steam\bin\cef\cef.win7x64
+45e8 Discord.exe                    7 59  73  normal       C:\Users\boowh\AppData\Local\Discord\app-1.0.9205
+7c2c CefSharp.BrowserSubprocess.exe 7 0   2   normal       C:\Program Files (x86)\Razer\Razer Services\Razer Central
+25c8 steamwebhelper.exe             7 0   1   normal       C:\Program Files (x86)\Steam\bin\cef\cef.win7x64
+4354 steamwebhelper.exe             7 0   0   normal       C:\Program Files (x86)\Steam\bin\cef\cef.win7x64
+36ac CefSharp.BrowserSubprocess.exe 7 3   3   above normal C:\Program Files (x86)\Razer\Razer Services\Razer Central
+7c1c steamwebhelper.exe             7 0   0   normal       C:\Program Files (x86)\Steam\bin\cef\cef.win7x64
+26ec Discord.exe                    7 0   4   normal       C:\Users\boowh\AppData\Local\Discord\app-1.0.9205
+1f38 Discord.exe                    7 5   23  above normal C:\Users\boowh\AppData\Local\Discord\app-1.0.9205
+6eac Discord.exe                    7 0   4   normal       C:\Users\boowh\AppData\Local\Discord\app-1.0.9205
+7d9c Voicemod.exe                   7 28  256 normal       C:\Users\boowh\AppData\Local\VoicemodV3\app\last
+3024 EACefSubProcess.exe            7 5   22  above normal C:\Program Files\Electronic Arts\EA Desktop\EA Desktop
+3218 AppleMobileDeviceLauncher.exe  7 0   1   normal       C:\Program Files\WindowsApps\AppleInc.AppleDevices_1.1284.24577.0_x64__nzyj5cx40ttqa
+0a44 XboxPcAppFT.exe                7 0   8   normal       C:\Program Files\WindowsApps\Microsoft.GamingApp_2508.1001.27.0_x64__8wekyb3d8bbwe
+4024 Copilot.exe                    7 51  49  normal       C:\Program Files\WindowsApps\Microsoft.Copilot_1.25082.139.0_x64__8wekyb3d8bbwe
+47a8 AppleMobileDeviceProcess.exe   7 0   4   normal       C:\Program Files\WindowsApps\AppleInc.AppleDevices_1.1284.24577.0_x64__nzyj5cx40ttqa
+6b28 ShellExperienceHost.exe        7 13  40  normal       C:\Windows\SystemApps\ShellExperienceHost_cw5n1h2txyewy
+5d28 RuntimeBroker.exe              7 4   10  normal       C:\Windows\System32
+7fb4 EALocalHostSvc.exe             7 0   15  normal       C:\Program Files\Electronic Arts\EA Desktop\EA Desktop
+72ec crashpad_handler.exe           7 0   4   normal       C:\Users\boowh\AppData\Local\VoicemodV3\app\last
+23ac CompPkgSrv.exe                 7 0   1   normal       C:\Windows\System32
+5d98 Discord.exe                    7 1   26  normal       C:\Users\boowh\AppData\Local\Discord\app-1.0.9205
+30a0 EACefSubProcess.exe            7 0   1   normal       C:\Program Files\Electronic Arts\EA Desktop\EA Desktop
+6ad8 EACefSubProcess.exe            7 0   1   normal       C:\Program Files\Electronic Arts\EA Desktop\EA Desktop
+085c CefSharp.BrowserSubprocess.exe 7 0   2   normal       C:\Program Files (x86)\Razer\Razer Services\Razer Central
+2354 CefSharp.BrowserSubprocess.exe 7 0   2   idle         C:\Program Files (x86)\Razer\Razer Services\Razer Central
+7d34 CefSharp.BrowserSubprocess.exe 7 0   2   normal       C:\Program Files (x86)\Razer\Razer Services\Razer Central
+7068 Discord.exe                    7 0   1   normal       C:\Users\boowh\AppData\Local\Discord\app-1.0.9205
+2d14 EACefSubProcess.exe            7 0   1   normal       C:\Program Files\Electronic Arts\EA Desktop\EA Desktop
+2fe4 QtWebEngineProcess.exe         7 0   2   normal       C:\Users\boowh\AppData\Local\VoicemodV3\app\last
+05dc RadeonSoftware.exe             7 26  66  normal       C:\Program Files\AMD\CNext\CNext
+5aa8 steamwebhelper.exe             7 0   0   normal       C:\Program Files (x86)\Steam\bin\cef\cef.win7x64
+62d4 cncmd.exe                      7 0   1   normal       C:\Program Files\AMD\CNext\CNext
+5be0 cmd.exe                        7 0   1   normal       C:\Windows\System32
+534c conhost.exe                    7 10  3   normal       C:\Windows\System32
+20f8 AMDRSServ.exe                  7 0   0
+64e4 AMDRSSrcExt.exe                7 4   16  normal       C:\Program Files\AMD\CNext\CNext
+04f0 WmiApSrv.exe                   0 0   0
+8354 amdow.exe                      7 0   0
+5ba8 dllhost.exe                    7 0   3   normal       C:\Windows\System32
+46dc dllhost.exe                    7 0   7   normal       C:\Windows\System32
+8318 ApplicationFrameHost.exe       7 27  12  normal       C:\Windows\System32
+7418 SystemSettings.exe             7 11  33  normal       C:\Windows\ImmersiveControlPanel
+19d4 AMDInstallManager.exe          7 36  28  normal       C:\Program Files\AMD\AMDInstallManager
+6a2c rundll32.exe                   7 0   2   normal       C:\Windows\System32
+3978 EACefSubProcess.exe            7 0   1   idle         C:\Program Files\Electronic Arts\EA Desktop\EA Desktop
+2d74 svchost.exe                    0 0   0
+3990 OneDrive.Sync.Service.exe      7 10  15  below normal C:\Users\boowh\AppData\Local\Microsoft\OneDrive\25.149.0803.0003
+6d8c SearchProtocolHost.exe         0 0   0
+4f40 taskhostw.exe                  7 0   2   normal       C:\Windows\System32
+24f8 svchost.exe                    0 0   0
+1cb8 svchost.exe                    0 0   0
+2a90 TrustedInstaller.exe           0 0   0
+3c8c TiWorker.exe                   0 0   0
+225c svchost.exe                    0 0   0
+54ac svchost.exe                    0 0   0
+0fd8 audiodg.exe                    0 0   0
+180c QtWebEngineProcess.exe         7 0   0   normal       C:\Users\boowh\AppData\Local\VoicemodV3\app\last
+581c svchost.exe                    0 0   0
+2554 unsecapp.exe                   7 0   4   normal       C:\Windows\System32\wbem
+7488 msedge.exe                     7 2   38  normal       C:\Program Files (x86)\Microsoft\Edge\Application
+2460 msedge.exe                     7 0   3   normal       C:\Program Files (x86)\Microsoft\Edge\Application
+7a40 msedge.exe                     7 0   6   normal       C:\Program Files (x86)\Microsoft\Edge\Application
+6494 msedge.exe                     7 1   11  above normal C:\Program Files (x86)\Microsoft\Edge\Application
+38a0 msedge.exe                     7 0   0   normal       C:\Program Files (x86)\Microsoft\Edge\Application
+87b8 msedge.exe                     7 0   0   idle         C:\Program Files (x86)\Microsoft\Edge\Application
+6fb0 msedge.exe                     7 0   0   idle         C:\Program Files (x86)\Microsoft\Edge\Application
+4298 FileCoAuth.exe                 7 0   9   normal       C:\Users\boowh\AppData\Local\Microsoft\OneDrive\25.149.0803.0003
+4274 SearchFilterHost.exe           0 0   0
+5ec0 smartscreen.exe                7 0   4   normal       C:\Windows\System32
+5158 Themida64.exe                  7 540 272 normal       C:\Users\boowh\OneDrive\Desktop\thermida
+3dd4 MpCmdRun.exe                   0 0   0
+
+hardware:
++ {1ed2bbf9-11f0-4084-b21f-ad83a8e6dcdc}
+  - Fax
+  - Microsoft Print to PDF
+  - Microsoft XPS Document Writer
+  - OneNote for Windows 10
+  - Root Print Queue
++ {36fc9e60-c465-11cf-8056-444553540000}
+  - AMD USB 3.10 eXtensible Host Controller - 1.10 (Microsoft)
+  - AMD USB 3.10 eXtensible Host Controller - 1.10 (Microsoft)
+  - USB Composite Device
+  - USB Composite Device
+  - USB Root Hub (USB 3.0)
+  - USB Root Hub (USB 3.0)
++ {4d36e966-e325-11ce-bfc1-08002be10318}
+  - ACPI x64-based PC
++ {4d36e967-e325-11ce-bfc1-08002be10318}
+  - ADATA SU750
++ {4d36e968-e325-11ce-bfc1-08002be10318}
+  - Radeon RX 5500 XT (driver 32.0.21025.1024)
++ {4d36e96a-e325-11ce-bfc1-08002be10318}
+  - Standard SATA AHCI Controller
+  - Standard SATA AHCI Controller
+  - Standard SATA AHCI Controller
++ {4d36e96b-e325-11ce-bfc1-08002be10318}
+  - HID Keyboard Device
+  - HID Keyboard Device
+  - HID Keyboard Device
+  - HID Keyboard Device
++ {4d36e96c-e325-11ce-bfc1-08002be10318}
+  - AMD High Definition Audio Device (driver 10.0.1.40)
+  - AMD Streaming Audio Device (driver 1.0.0.14)
+  - High Definition Audio Device
+  - Voicemod Virtual Audio Device (WDM) (driver 2024.7.1.0)
++ {4d36e96e-e325-11ce-bfc1-08002be10318}
+  - Generic PnP Monitor
++ {4d36e96f-e325-11ce-bfc1-08002be10318}
+  - HID-compliant mouse
+  - HID-compliant mouse
++ {4d36e972-e325-11ce-bfc1-08002be10318}
+  - Bluetooth Device (Personal Area Network)
+  - Intel(R) Dual Band Wireless-AC 3168
+  - Microsoft Kernel Debug Network Adapter
+  - Microsoft Wi-Fi Direct Virtual Adapter
+  - Microsoft Wi-Fi Direct Virtual Adapter #2
+  - Realtek PCIe GbE Family Controller
+  - WAN Miniport (IKEv2)
+  - WAN Miniport (IP)
+  - WAN Miniport (IPv6)
+  - WAN Miniport (L2TP)
+  - WAN Miniport (Network Monitor)
+  - WAN Miniport (PPPOE)
+  - WAN Miniport (PPTP)
+  - WAN Miniport (SSTP)
++ {4d36e978-e325-11ce-bfc1-08002be10318}
+  - Communications Port (COM1)
++ {4d36e97b-e325-11ce-bfc1-08002be10318}
+  - Microsoft Storage Spaces Controller
+  - Xvdd SCSI Miniport (driver 10.0.22023.2)
++ {4d36e97d-e325-11ce-bfc1-08002be10318}
+  - ACPI Fixed Feature Button
+  - ACPI Power Button
+  - AMD Controller Emulation (driver 24.20.0.10)
+  - AMD Crash Defender (driver 25.10.0.1)
+  - AMD GPIO Controller (driver 2.2.0.121)
+  - AMD GPIO Controller (driver 2.0.1.0)
+  - AMD PCI (driver 1.0.0.83)
+  - AMD PCI (driver 1.0.0.83)
+  - AMD PCI Express Downstream Switch Port
+  - AMD PCI Express Upstream Switch Port
+  - AMD SMBus (driver 5.12.0.31)
+  - Composite Bus Enumerator
+  - Direct memory access controller
+  - High Definition Audio Bus (driver 24.10.0.1)
+  - High Definition Audio Controller
+  - High precision event timer
+  - Logitech G HUB Virtual Bus Enumerator (driver 2022.3.0.2)
+  - Microsoft ACPI-Compliant System
+  - Microsoft Basic Display Driver
+  - Microsoft Basic Render Driver
+  - Microsoft Hyper-V Virtualization Infrastructure Driver
+  - Microsoft System Management BIOS Driver
+  - Microsoft Virtual Drive Enumerator
+  - Microsoft Windows Management Interface for ACPI
+  - Motherboard resources
+  - Motherboard resources
+  - Motherboard resources
+  - Motherboard resources
+  - Motherboard resources
+  - Motherboard resources
+  - NDIS Virtual Network Adapter Enumerator
+  - PCI Express Downstream Switch Port
+  - PCI Express Downstream Switch Port
+  - PCI Express Downstream Switch Port
+  - PCI Express Root Complex
+  - PCI Express Root Port
+  - PCI Express Root Port
+  - PCI Express Root Port
+  - PCI Express Root Port
+  - PCI Express Root Port
+  - PCI Express Root Port
+  - PCI Express Upstream Switch Port
+  - PCI standard host CPU bridge
+  - PCI standard host CPU bridge
+  - PCI standard host CPU bridge
+  - PCI standard host CPU bridge
+  - PCI standard host CPU bridge
+  - PCI standard host CPU bridge
+  - PCI standard host CPU bridge
+  - PCI standard host CPU bridge
+  - PCI standard host CPU bridge
+  - PCI standard host CPU bridge
+  - PCI standard host CPU bridge
+  - PCI standard host CPU bridge
+  - PCI standard host CPU bridge
+  - PCI standard host CPU bridge
+  - PCI standard host CPU bridge
+  - PCI standard host CPU bridge
+  - PCI standard ISA bridge
+  - Plug and Play Software Device Enumerator
+  - Programmable interrupt controller
+  - Remote Desktop Device Redirector Bus
+  - System board
+  - System CMOS/real time clock
+  - System speaker
+  - System timer
+  - UMBus Root Bus Enumerator
+  - Volume Manager
++ {50127dc3-0f36-415e-a6cc-4cb3be910b65}
+  - AMD Ryzen 5 3600 6-Core Processor
+  - AMD Ryzen 5 3600 6-Core Processor
+  - AMD Ryzen 5 3600 6-Core Processor
+  - AMD Ryzen 5 3600 6-Core Processor
+  - AMD Ryzen 5 3600 6-Core Processor
+  - AMD Ryzen 5 3600 6-Core Processor
+  - AMD Ryzen 5 3600 6-Core Processor
+  - AMD Ryzen 5 3600 6-Core Processor
+  - AMD Ryzen 5 3600 6-Core Processor
+  - AMD Ryzen 5 3600 6-Core Processor
+  - AMD Ryzen 5 3600 6-Core Processor
+  - AMD Ryzen 5 3600 6-Core Processor
++ {5c4c3332-344d-483c-8739-259e934c9cc8}
+  - AMD-OpenCL User Mode Driver (driver 32.0.21025.1024)
+  - AMD-Windows Support Components (driver 32.0.21025.1024)
+  - SteelSeries GG Component (driver 1.3.2.0)
++ {62f9c741-b25a-46ce-b54c-9bccce08b6f2}
+  - Bluetooth
+  - Family Room TV
+  - Family Room TV
+  - Microsoft Device Association Root Enumerator
+  - Microsoft GS Wavetable Synth
+  - Microsoft Radio Device Enumeration Bus
+  - Microsoft RRAS Root Enumerator
+  - Wi-Fi
++ {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+  - HID-compliant consumer control device
+  - HID-compliant consumer control device
+  - HID-compliant device
+  - HID-compliant system controller
+  - HID-compliant vendor-defined device
+  - HID-compliant vendor-defined device
+  - HID-compliant vendor-defined device
+  - HID-compliant vendor-defined device
+  - Logitech G HUB Virtual Keyboard (driver 2022.3.0.2)
+  - USB Input Device
+  - USB Input Device
+  - USB Input Device
+  - USB Input Device
+  - USB Input Device
+  - USB Input Device
+  - USB Input Device
+  - USB Input Device
+  - USB Input Device
++ {c166523c-fe0c-4a94-a586-f1a80cfbbf3e}
+  - 1 - ASUS VG328 (AMD High Definition Audio Device)
+  - Line (Voicemod Virtual Audio Device (WDM))
+  - Microphone (Voicemod Virtual Audio Device (WDM))
++ {e0cbf06c-cd8b-4647-bb8a-263b43f0f974}
+  - Bluetooth Device (RFCOMM Protocol TDI)
+  - Intel(R) Wireless Bluetooth(R) (driver 20.100.10.7)
+  - Microsoft Bluetooth Enumerator
+  - Microsoft Bluetooth LE Enumerator
+
+cpu registers:
+eax = 0b9ffa90
+ebx = 0c7441c8
+ecx = 00000000
+edx = 0ceebe98
+esi = 06fc55dc
+edi = 00000020
+eip = 00530733
+esp = 0019f2b4
+ebp = 0019f320
+
+stack dump:
+0019f2b4  33 07 53 00 de fa ed 0e - 01 00 00 00 07 00 00 00  3.S.............
+0019f2c4  c8 f2 19 00 33 07 53 00 - 90 fa 9f 0b c8 41 74 0c  ....3.S......At.
+0019f2d4  dc 55 fc 06 20 00 00 00 - 20 f3 19 00 e4 f2 19 00  .U.. ... .......
+0019f2e4  30 f3 19 00 b4 a5 40 00 - 20 f3 19 00 13 01 00 00  0.....@. .......
+0019f2f4  c8 41 74 0c 01 f6 19 00 - 00 00 00 00 00 00 00 00  .At.............
+0019f304  00 00 00 00 00 00 00 00 - 9c 59 fc 06 11 b9 50 00  .........Y....P.
+0019f314  7c f3 fd 06 11 89 f1 0b - d2 97 40 00 48 f3 19 00  |.........@.H...
+0019f324  e9 05 53 00 00 00 00 00 - 20 00 00 00 54 f3 19 00  ..S..... ...T...
+0019f334  93 a7 40 00 48 f3 19 00 - c8 41 74 0c ac fa 60 00  ..@.H....At...`.
+0019f344  78 89 f1 0b 74 f3 19 00 - 64 d3 e9 00 20 00 00 00  x...t...d... ...
+0019f354  7c f3 19 00 b4 a5 40 00 - 74 f3 19 00 00 00 00 00  |.....@.t.......
+0019f364  1b 39 38 01 23 39 38 01 - 58 f6 19 00 dc 55 fc 06  .98.#98.X....U..
+0019f374  94 f6 19 00 27 9b 38 01 - 9c f6 19 00 b4 a5 40 00  ....'.8.......@.
+0019f384  94 f6 19 00 13 01 00 00 - ac fa 60 00 78 89 f1 0b  ..........`.x...
+0019f394  00 00 00 00 00 00 00 00 - 00 00 00 00 00 00 00 00  ................
+0019f3a4  00 00 00 00 00 00 00 00 - ce 30 25 5b 00 00 00 00  .........0%[....
+0019f3b4  10 e2 45 00 00 00 00 00 - 20 00 00 00 00 00 00 00  ..E..... .......
+0019f3c4  00 00 00 00 ff ff ff ff - 20 00 00 00 38 ad 2c c4  ........ ...8.,.
+0019f3d4  4c 1e dc 01 92 49 2d c4 - 4c 1e dc 01 8e 12 07 be  L....I-.L.......
+0019f3e4  4c 1e dc 01 00 00 00 00 - 10 e2 45 00 00 00 00 00  L.........E.....
+
+disassembling:
+[...]
+0053071c   mov     ecx, [$13e999c]
+00530722   mov     dl, 1
+00530724   mov     eax, [$504494]
+00530729   call    -$d4dda ($45b954)      ; segment%24.public%2566 (Themida64.exe)
+0053072e   call    -$12605b ($40a6d8)     ; segment%0.public%326 (Themida64.exe)
+00530733 > lea     eax, [ebx+8]
+00530736   mov     edx, esi
+00530738   call    -$12530d ($40b430)     ; segment%0.public%379 (Themida64.exe)
+0053073d   xor     eax, eax
+0053073f   pop     edx
+00530740   pop     ecx
+[...]
+
